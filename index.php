@@ -9,16 +9,24 @@
             width:65%;
         }
         th,td{
-            border:1px solid #ed11a3;
+            border:1px solid #dbb6ee;
             padding:10px;
             text-aling: left;
         }
         th{
-            background-color:#ed11a3;
+            background-color:#dbb6ee;
             color:white;
         }
         tr:nth-child(even){
             background-color:#eeeeee;
+        }
+        table{
+          width: 80%;
+          margin: auto;
+        }
+        a{
+          text-aling: center;
+          margin: 0 auto;
         }
         </style>
 </head>
@@ -40,7 +48,7 @@
 </thead>
 <tbody>
   <?php
-  $sql="SELECT id,nome,destino,descricao,duracao,valor FROM clientes";
+  $sql="SELECT id,nome,destino,descricao,duracao,valor FROM pacotes";
   $resultado=mysqli_query($conexao,$sql);
   //var_dump($resultado);
   while($linha=mysqli_fetch_assoc($resultado)){
@@ -56,7 +64,7 @@
     echo "</tr>";
       }
       ?>
-      </tbody>
+</tbody>
 </table>
 <a href="insere.html"> Adicionar turista</a>
 </body>

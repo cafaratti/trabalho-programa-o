@@ -9,7 +9,7 @@
     <?php
     include "conecta.php";
     $id=$_GET['id'];
-    $sql="DELETE FROM clientes WHERE id=$id";
+    $sql="DELETE FROM pacotes WHERE id=$id";
     $resultado=mysqli_query($conexao,$sql);
     if($resultado){
         header("Location:index.php");

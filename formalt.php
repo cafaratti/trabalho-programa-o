@@ -9,7 +9,7 @@
 <?php
 include "conecta.php";
 $id=$_GET['id'];
-$sql="SELECT * FROM clientes WHERE id=$id";
+$sql="SELECT * FROM pacotes  WHERE id=$id";
 $resultado=mysqli_query($conexao,$sql);
 $linha=mysqli_fetch_array($resultado);
 mysqli_close($conexao);    
